@@ -25,6 +25,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Token Civilization · Token 文明" }],
     title: TITLE_EN,
     description:
       "AI thinks in tokens. Markets think in tokens. Civilization is discovering one abstraction from two directions at once.",
@@ -35,6 +36,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: TITLE_EN,
     description: "AI thinks in tokens. Markets think in tokens. The substrate is the same word.",
